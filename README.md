@@ -64,3 +64,12 @@ Output:
 ```text
 Hello, World!
 ```
+
+## PR Artifacts
+
+The Assessment recipe requires Node.js 22+ and an authenticated GitHub CLI. Edit `pr-notes.md` with the change summary and specific review checks. Omit `--publish` for the local preview at `out/assessment.md`; append it to attach the Assessment to the pull request:
+
+```bash
+node recipes/assessment.mjs OWNER/REPO PR_NUMBER pr-notes.md
+node recipes/assessment.mjs OWNER/REPO PR_NUMBER pr-notes.md --publish
+```
